@@ -1,0 +1,18 @@
+{
+  "q": 100,
+  "repeats": 2,
+  "budgets": [
+    128,
+    256,
+    512,
+    1024,
+    2048,
+    4096,
+    8192,
+    16384
+  ],
+  "binary": "edfe6154f510a8e3f5bda9c11d51b2f83aa718bca1a46573bea9d915f2168a73",
+  "uniform_data_seed": 42,
+  "uniform_query_seed": 20261214,
+  "sift_queries": "72168e225e5552794a0c7a5233fe514c3270339ad41999cf467b8f7188b90292"
+}

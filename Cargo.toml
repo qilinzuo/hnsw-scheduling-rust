@@ -1,0 +1,39 @@
+[package]
+name = "hnsw-scheduling-rust"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+publish = false
+description = "Research baseline extracted from rustv for HNSW neighbor scheduling"
+
+[lib]
+name = "hnsw_scheduling"
+
+[[bench]]
+name = "baseline"
+harness = false
+
+[[bench]]
+name = "exact_compare"
+harness = false
+
+[[bench]]
+name = "rq1_scaling"
+harness = false
+
+[profile.release]
+debug = 1
+
+[dependencies]
+
+[[bench]]
+name = "batch_staging"
+harness = false
+
+[[bench]]
+name = "index_memory"
+harness = false
+
+[[bench]]
+name = "stream_memory"
+harness = false
